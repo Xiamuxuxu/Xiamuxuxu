@@ -3,7 +3,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/compact-intro-dark.svg">
   <source media="(max-width: 767px)" srcset="./assets/compact-intro-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg">
-  <img alt="Hi, I’m Xiamu. I build AI tools and interactive prototypes. View repositories." width="100%" src="./assets/intro-light.svg">
+  <img alt="Hi, I’m Xiamu. Turning ideas into products with AI. View repositories." width="100%" src="./assets/intro-light.svg">
 </picture></a>
 </div>
 
