@@ -38,4 +38,9 @@
 
 ## Writing
 
-[在微信阅读原文 ↗](https://mp.weixin.qq.com/s/KRJ8_WBdv6mWxBDNGSVF0g)
+<table>
+<tr>
+<td width="30%"><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md"><img src="./articles/2026-12-22-gpt-ada/gpt-ada.png" alt="GPT-Ada 到底有多强？" width="100%"></a></td>
+<td><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md"><strong>OpenAI 放出最强模型 GPT-Ada，却只卖给顶级大厂：AI 正在分化成“贵族版”和“平民版”？</strong></a><br><br>夏目派 · 2026-12-22 · <a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md">阅读全文</a></td>
+</tr>
+</table>
