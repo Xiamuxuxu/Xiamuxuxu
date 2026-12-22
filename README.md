@@ -35,3 +35,7 @@
 </div>
 
 [Natsume preview ↗](https://github.com/Xiamuxuxu/natsume-desktop-pet/blob/main/动作试片/冬季敞襟五段-0.93.png)　 ·　 [Scene Studio demo ↗](https://scene-studio-ashen.vercel.app/)　 ·　 [Aowu demo ↗](https://xiamuxuxu.github.io/aowu-pet-proposal/)
+
+## Writing
+
+[在微信阅读原文 ↗](https://mp.weixin.qq.com/s/KRJ8_WBdv6mWxBDNGSVF0g)
