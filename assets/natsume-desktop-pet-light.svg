@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="73" viewBox="0 0 880 73" role="img"><title>Natsume Desktop Pet — A macOS companion with seasonal animations and voice commands.</title><g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" fill="#1f2328"><rect x="1" y="14" width="42" height="42" rx="10" fill="#f6f8fa" stroke="#e3e8ed"/><g transform="translate(10 23)" fill="none" stroke="#1f2328" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1.7" y="2.5" width="20.6" height="15.8" rx="2.5"/><path d="M8 21.6h8M12 18.5v3M6.5 13v-6l3.4 2a9 9 0 0 1 4.2 0l3.4-2v6c0 4-11 4-11 0Z"/><path d="M10 12v.6m4-.6v.6"/></g>
+<text x="59" y="29" font-size="17" font-weight="600">Natsume Desktop Pet</text><path d="M247 27l8-8m-7 0h7v7" fill="none" stroke="#59636e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="59" y="52" font-size="15" fill="#59636e">A macOS companion with seasonal animations and voice commands.</text>
+<circle cx="778" cy="35" r="5.3" fill="#F05138"/><text x="792" y="40" font-size="14" fill="#59636e">Swift</text>
+<path d="M0 72H880" stroke="#e3e8ed"/></g></svg>

@@ -10,6 +10,14 @@
 ## Selected work
 
 <div>
+<a href="https://github.com/Xiamuxuxu/natsume-desktop-pet"><picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/compact-natsume-desktop-pet-dark.svg">
+  <source media="(max-width: 767px)" srcset="./assets/compact-natsume-desktop-pet-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/natsume-desktop-pet-dark.svg">
+  <img alt="Natsume Desktop Pet — A macOS companion with seasonal animations and voice commands. (Swift)" width="100%" src="./assets/natsume-desktop-pet-light.svg">
+</picture></a>
+</div>
+<div>
 <a href="https://github.com/Xiamuxuxu/scene-studio"><picture>
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/compact-scene-studio-dark.svg">
   <source media="(max-width: 767px)" srcset="./assets/compact-scene-studio-light.svg">
@@ -26,4 +34,4 @@
 </picture></a>
 </div>
 
-[Scene Studio demo ↗](https://scene-studio-ashen.vercel.app/)　 ·　 [Aowu demo ↗](https://xiamuxuxu.github.io/aowu-pet-proposal/)
+[Natsume preview ↗](https://github.com/Xiamuxuxu/natsume-desktop-pet/blob/main/动作试片/冬季敞襟五段-0.93.png)　 ·　 [Scene Studio demo ↗](https://scene-studio-ashen.vercel.app/)　 ·　 [Aowu demo ↗](https://xiamuxuxu.github.io/aowu-pet-proposal/)
