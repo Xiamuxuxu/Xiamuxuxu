@@ -41,7 +41,7 @@
 <table>
 <tr>
 <td width="30%"><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md"><img src="./articles/2026-12-23-world-labs-martel/martel-vs-video.png" alt="一图变 3D，和普通 AI 视频有啥区别？" width="100%"></a></td>
-<td><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md"><strong>World_Labs_Martel_公众号完稿-v4</strong></a><br><br>夏目派 · 2026-12-23 · <a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md">阅读全文</a></td>
+<td><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md"><strong>传一张雪村照片就能生成 3D 街区，World Labs 这项新研究看完让人眼前一亮</strong></a><br><br>夏目派 · 2026-12-23 · <a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md">阅读全文</a></td>
 </tr>
 <tr>
 <td width="30%"><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md"><img src="./articles/2026-12-22-gpt-ada/gpt-ada.png" alt="GPT-Ada 到底有多强？" width="100%"></a></td>

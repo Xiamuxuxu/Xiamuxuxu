@@ -1,6 +1,6 @@
-# World_Labs_Martel_公众号完稿-v4
+# 传一张雪村照片就能生成 3D 街区，World Labs 这项新研究看完让人眼前一亮
 
-**夏目派** · 2026 年 12 月 23 日 · [微信原文](https://mp.weixin.qq.com/s/QG2hko7xPLWDK7CD-y7xaA) · [下载 PDF](./world-labs-martel.pdf)
+**夏目派** · 2026 年 12 月 23 日 · [微信原文](https://mp.weixin.qq.com/s/1Cb5HJfuAxZ3UnvTeKnHrw) · [下载 PDF](./world-labs-martel.pdf)
 
 说实话，在看到今天这条新闻之前，我对空间智能这个领域并不算了解。
 
@@ -10,9 +10,9 @@
 
 我专门去翻了官方原文和演示，先把官方这段 1 分 22 秒的实机视频放这儿，大家先直观感受一下，下面我再用通俗的话聊聊它到底厉害在哪里。
 
-[![Martel 实机演示视频封面](./martel-video.jpg)](https://mp.weixin.qq.com/s/QG2hko7xPLWDK7CD-y7xaA)
+[![Martel 实机演示视频封面](./martel-video.jpg)](https://mp.weixin.qq.com/s/1Cb5HJfuAxZ3UnvTeKnHrw)
 
-[在微信原文中观看实机演示 ↗](https://mp.weixin.qq.com/s/QG2hko7xPLWDK7CD-y7xaA)
+[在微信原文中观看实机演示 ↗](https://mp.weixin.qq.com/s/1Cb5HJfuAxZ3UnvTeKnHrw)
 
 ## 一、1 分钟生成 10 米实景，它和以前的 AI 有什么区别？
 
