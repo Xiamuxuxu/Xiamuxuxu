@@ -40,6 +40,10 @@
 
 <table>
 <tr>
+<td width="30%"><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md"><img src="./articles/2026-12-23-world-labs-martel/martel-vs-video.png" alt="一图变 3D，和普通 AI 视频有啥区别？" width="100%"></a></td>
+<td><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md"><strong>World_Labs_Martel_公众号完稿-v4</strong></a><br><br>夏目派 · 2026-12-23 · <a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md">阅读全文</a></td>
+</tr>
+<tr>
 <td width="30%"><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md"><img src="./articles/2026-12-22-gpt-ada/gpt-ada.png" alt="GPT-Ada 到底有多强？" width="100%"></a></td>
 <td><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md"><strong>OpenAI 放出最强模型 GPT-Ada，却只卖给顶级大厂：AI 正在分化成“贵族版”和“平民版”？</strong></a><br><br>夏目派 · 2026-12-22 · <a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md">阅读全文</a></td>
 </tr>
