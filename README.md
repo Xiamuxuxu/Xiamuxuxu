@@ -47,7 +47,7 @@
 ## Writing
 
 - [**每次 AI 发布都自称“第一”？深度拆解刷屏最多的三张成绩单**](./articles/2026-12-24-ai-benchmarks/README.md)  
-  夏目派 · 2026-12-24 · [阅读全文](./articles/2026-12-24-ai-benchmarks/README.md) · [微信原文](https://mp.weixin.qq.com/s/7lz4LjeF8ZoivoUZjnLY4w)
+  夏目派 · 2026-12-24 · [阅读全文](./articles/2026-12-24-ai-benchmarks/README.md)
 
 - [**传一张雪村照片就能生成 3D 街区，World Labs 这项新研究看完让人眼前一亮**](https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md)  
   夏目派 · 2026-12-23 · [阅读全文](https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md)
