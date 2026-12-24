@@ -38,13 +38,8 @@
 
 ## Writing
 
-<table>
-<tr>
-<td width="30%"><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md"><img src="./articles/2026-12-23-world-labs-martel/martel-vs-video.png" alt="一图变 3D，和普通 AI 视频有啥区别？" width="100%"></a></td>
-<td><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md"><strong>传一张雪村照片就能生成 3D 街区，World Labs 这项新研究看完让人眼前一亮</strong></a><br><br>夏目派 · 2026-12-23 · <a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md">阅读全文</a></td>
-</tr>
-<tr>
-<td width="30%"><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md"><img src="./articles/2026-12-22-gpt-ada/gpt-ada.png" alt="GPT-Ada 到底有多强？" width="100%"></a></td>
-<td><a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md"><strong>OpenAI 放出最强模型 GPT-Ada，却只卖给顶级大厂：AI 正在分化成“贵族版”和“平民版”？</strong></a><br><br>夏目派 · 2026-12-22 · <a href="https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md">阅读全文</a></td>
-</tr>
-</table>
+- [**传一张雪村照片就能生成 3D 街区，World Labs 这项新研究看完让人眼前一亮**](https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md)  
+  夏目派 · 2026-12-23 · [阅读全文](https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-23-world-labs-martel/README.md)
+
+- [**OpenAI 放出最强模型 GPT-Ada，却只卖给顶级大厂：AI 正在分化成“贵族版”和“平民版”？**](https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md)  
+  夏目派 · 2026-12-22 · [阅读全文](https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md)
