@@ -10,6 +10,14 @@
 ## Selected work
 
 <div>
+<a href="https://github.com/Xiamuxuxu/agent-token-ledger"><picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/compact-agent-token-ledger-dark.svg">
+  <source media="(max-width: 767px)" srcset="./assets/compact-agent-token-ledger-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/agent-token-ledger-dark.svg">
+  <img alt="Agent Token Ledger — A local dashboard for token usage and estimated API costs across AI coding tools. (Python)" width="100%" src="./assets/agent-token-ledger-light.svg">
+</picture></a>
+</div>
+<div>
 <a href="https://github.com/Xiamuxuxu/natsume-desktop-pet"><picture>
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/compact-natsume-desktop-pet-dark.svg">
   <source media="(max-width: 767px)" srcset="./assets/compact-natsume-desktop-pet-light.svg">
@@ -34,7 +42,7 @@
 </picture></a>
 </div>
 
-[Natsume preview ↗](https://github.com/Xiamuxuxu/natsume-desktop-pet/blob/main/动作试片/冬季敞襟五段-0.93.png)　 ·　 [Scene Studio demo ↗](https://scene-studio-ashen.vercel.app/)　 ·　 [Aowu demo ↗](https://xiamuxuxu.github.io/aowu-pet-proposal/)
+[Ledger preview ↗](https://github.com/Xiamuxuxu/agent-token-ledger/blob/main/docs/dashboard.png)　 ·　 [Natsume preview ↗](https://github.com/Xiamuxuxu/natsume-desktop-pet/blob/main/动作试片/冬季敞襟五段-0.93.png)　 ·　 [Scene Studio demo ↗](https://scene-studio-ashen.vercel.app/)　 ·　 [Aowu demo ↗](https://xiamuxuxu.github.io/aowu-pet-proposal/)
 
 ## Writing
 
