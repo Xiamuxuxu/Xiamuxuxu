@@ -1,9 +1,9 @@
 <div>
-<a href="https://github.com/Xiamuxuxu?tab=repositories"><picture>
+<a href="https://xiamuxuxu.github.io/xuyingying/"><picture>
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/compact-intro-dark.svg">
   <source media="(max-width: 767px)" srcset="./assets/compact-intro-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg">
-  <img alt="Hi, I’m Xiamu. Turning ideas into products with AI. View repositories." width="100%" src="./assets/intro-light.svg">
+  <img alt="Hi, I’m Xiamu. Turning ideas into products with AI. Visit my website." width="100%" src="./assets/intro-light.svg">
 </picture></a>
 </div>
 
@@ -43,3 +43,7 @@
 
 - [**OpenAI 放出最强模型 GPT-Ada，却只卖给顶级大厂：AI 正在分化成“贵族版”和“平民版”？**](https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md)  
   夏目派 · 2026-12-22 · [阅读全文](https://github.com/Xiamuxuxu/Xiamuxuxu/blob/main/articles/2026-12-22-gpt-ada/README.md)
+
+<p align="center">
+  <a href="https://xiamuxuxu.github.io/xuyingying/"><img src="./assets/website.svg" width="224" alt="Personal Website ↗"></a>
+</p>

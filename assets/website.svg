@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="44" viewBox="0 0 224 44" role="img">
+  <title>Personal Website ↗</title>
+  <style>text { fill: #35455b } .orbit { stroke: #59636e } @media (prefers-color-scheme: dark) { text { fill: #e6edf3 } .orbit { stroke: #c8d6e7 } }</style>
+  <g fill="none" class="orbit" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="24" cy="22" rx="15" ry="6" transform="rotate(-30 24 22)" opacity=".77"/>
+    <path d="M196 27l10-10m-9 0h9v9" stroke-width="1.6"/>
+  </g>
+  <circle cx="24" cy="22" r="6.5" fill="#de8052"/>
+  <text x="49" y="28" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="18">Personal Website</text>
+</svg>
