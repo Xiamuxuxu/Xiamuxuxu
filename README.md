@@ -46,6 +46,9 @@
 
 ## Writing
 
+- [**最近外网刷屏的 4 种 AI 视频玩法，附中文提示词**](./articles/2026-12-25-viral-ai-video-ideas/README.md)  
+  夏目派 · 2026-12-25 · [阅读全文](./articles/2026-12-25-viral-ai-video-ideas/README.md)
+
 - [**每次 AI 发布都自称“第一”？深度拆解刷屏最多的三张成绩单**](./articles/2026-12-24-ai-benchmarks/README.md)  
   夏目派 · 2026-12-24 · [阅读全文](./articles/2026-12-24-ai-benchmarks/README.md)
 
