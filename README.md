@@ -46,6 +46,9 @@
 
 ## Writing
 
+- [**大模型路由怎么落地？成熟 AI 产品经理的四步决策框架**](./articles/2026-12-26-model-routing/README.md)  
+  夏目派 · 2026-12-26 · [阅读全文](./articles/2026-12-26-model-routing/README.md)
+
 - [**最近外网刷屏的 4 种 AI 视频玩法，附中文提示词**](./articles/2026-12-25-viral-ai-video-ideas/README.md)  
   夏目派 · 2026-12-25 · [阅读全文](./articles/2026-12-25-viral-ai-video-ideas/README.md)
 
