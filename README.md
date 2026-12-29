@@ -10,6 +10,22 @@
 ## Selected work
 
 <div>
+<a href="https://github.com/Xiamuxuxu/prism-medical-eval"><picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/compact-prism-medical-eval-dark.svg">
+  <source media="(max-width: 767px)" srcset="./assets/compact-prism-medical-eval-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/prism-medical-eval-dark.svg">
+  <img alt="Prism · 棱镜 — Check how medical AI agents respond and use tools in six simulated workflows. (JavaScript)" width="100%" src="./assets/prism-medical-eval-light.svg">
+</picture></a>
+</div>
+<div>
+<a href="https://github.com/Xiamuxuxu/sparkflight"><picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/compact-sparkflight-dark.svg">
+  <source media="(max-width: 767px)" srcset="./assets/compact-sparkflight-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sparkflight-dark.svg">
+  <img alt="SparkFlight · 灵感起飞 — A toolkit for nontechnical product managers to build, test, and launch AI apps. (Shell)" width="100%" src="./assets/sparkflight-light.svg">
+</picture></a>
+</div>
+<div>
 <a href="https://github.com/Xiamuxuxu/agent-token-ledger"><picture>
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/compact-agent-token-ledger-dark.svg">
   <source media="(max-width: 767px)" srcset="./assets/compact-agent-token-ledger-light.svg">
@@ -42,7 +58,8 @@
 </picture></a>
 </div>
 
-[Ledger preview ↗](https://github.com/Xiamuxuxu/agent-token-ledger/blob/main/docs/dashboard.png)　 ·　 [Natsume preview ↗](https://github.com/Xiamuxuxu/natsume-desktop-pet/blob/main/动作试片/冬季敞襟五段-0.93.png)　 ·　 [Scene Studio demo ↗](https://scene-studio-ashen.vercel.app/)　 ·　 [Aowu demo ↗](https://xiamuxuxu.github.io/aowu-pet-proposal/)
+[Prism walkthrough ↗](https://github.com/Xiamuxuxu/prism-medical-eval#三分钟演示)　 ·　 [SparkFlight quick start ↗](https://github.com/Xiamuxuxu/sparkflight#-快速开始)　 ·　 [Ledger preview ↗](https://github.com/Xiamuxuxu/agent-token-ledger/blob/main/docs/dashboard.png)<br>
+[Natsume preview ↗](https://github.com/Xiamuxuxu/natsume-desktop-pet/blob/main/动作试片/冬季敞襟五段-0.93.png)　 ·　 [Scene Studio demo ↗](https://scene-studio-ashen.vercel.app/)　 ·　 [Aowu demo ↗](https://xiamuxuxu.github.io/aowu-pet-proposal/)
 
 ## Writing
 
