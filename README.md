@@ -63,6 +63,9 @@
 
 ## Writing
 
+- [**AI 产品做兜底，本质上是在给“错误”定价**](./articles/2026-12-29-ai-fallback-error-cost/README.md)  
+  夏目派 · 2026-12-29 · [阅读全文](./articles/2026-12-29-ai-fallback-error-cost/README.md)
+
 - [**别再把 Excel 题库当评测集了：拆解 AI 产品真正能落地的“考卷”与“考场”**](./articles/2026-12-28-excel-eval-set/README.md)  
   夏目派 · 2026-12-28 · [阅读全文](./articles/2026-12-28-excel-eval-set/README.md)
 
