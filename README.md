@@ -63,6 +63,9 @@
 
 ## Writing
 
+- [**跟 AI 说话这件事，终于不用再像用对讲机了**](./articles/2027-01-02-qwen-audio-4/README.md)  
+  夏目派 · 2027-01-02 · [阅读全文](./articles/2027-01-02-qwen-audio-4/README.md)
+
 - [**AI 产品做兜底，本质上是在给“错误”定价**](./articles/2026-12-29-ai-fallback-error-cost/README.md)  
   夏目派 · 2026-12-29 · [阅读全文](./articles/2026-12-29-ai-fallback-error-cost/README.md)
 
